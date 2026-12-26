@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Ground states of the nonlinear Schrödinger equation for orthonormal functions"
+type: software
+authors:
+  - family-names: Gontier
+    given-names: David
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/davidgontier/fermionic-nls-ground-states"
+preferred-citation:
+  type: article
+  title: "The nonlinear Schrödinger equation for orthonormal functions: existence of ground states"
+  authors:
+    - family-names: Gontier
+      given-names: David
+    - family-names: Lewin
+      given-names: Mathieu
+    - family-names: Nazar
+      given-names: Faizan Q.
+  journal: "Archive for Rational Mechanics and Analysis"
+  volume: 240
+  start: 1203
+  end: 1254
+  year: 2021
+  doi: 10.1007/s00205-021-01634-7

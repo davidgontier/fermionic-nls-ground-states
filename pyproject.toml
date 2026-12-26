@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fermionic-nls"
+description = "Ground states of the nonlinear Schrodinger equation for orthonormal functions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "David Gontier" }]
+keywords = ["nonlinear Schrodinger equation", "orthonormal functions", "Lieb-Thirring", "crystallization"]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["fermionic-nls[plot]", "pytest>=7", "ruff"]
+
+[project.urls]
+Article = "https://doi.org/10.1007/s00205-021-01634-7"
+Preprint = "https://arxiv.org/abs/2002.04963"
+Repository = "https://github.com/davidgontier/fermionic-nls-ground-states"
+
+[tool.hatch.version]
+path = "src/fermionic_nls/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fermionic_nls"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "NPY", "UP", "W"]
