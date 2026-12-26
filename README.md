@@ -102,7 +102,7 @@ Nothing proves that the states found are the global minimizers.
 ## Differences with the figures of the article
 
 **Figures 2 and 3, $N = 5$ and $N = 7$.** The article shows symmetric states, computed
-from a single initial configuration for each $N$. Lower energies exist in both cases.
+from a single initial configuration for each $N$. Claude Opus 5.5 found that lower energies exist in both cases.
 For $N = 5$, the symmetric state is unstable: a small perturbation leads to the bent
 state above. For $N = 7$, the hexagon with its center is only a local minimum. In
 particular, we find $J(7)/7 < J(6)/6$, which was unclear in the article.
@@ -121,7 +121,7 @@ particular, we find $J(7)/7 < J(6)/6$, which was unclear in the article.
 to each other.
 
 **Accuracy.** The initial code used finite differences, with an error of about
-$10^{-5}$ on $J(N)/N$ in dimension two.
+$10^{-5}$ on $J(N)/N$ in dimension two. The new code uses Fourier basis, and a preconditionning method which allows for much faster convergence. 
 
 ## A large cluster
 
