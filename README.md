@@ -7,7 +7,7 @@
 This code computes the ground states of the nonlinear Schrödinger (NLS) equation for
 $N$ orthonormal functions, in dimensions one and two. The initial code was written by
 David Gontier in 2019-2020, with a shooting method by Mathieu Lewin. It was entirely
-rewritten by Claude Opus 5.6 in 2026 (see below for the main differences).
+rewritten by Claude Opus 5.5 in 2026 (see below for the main differences).
 
 It reproduces the figures of the article
 
@@ -121,7 +121,7 @@ particular, we find $J(7)/7 < J(6)/6$, which was unclear in the article.
 to each other.
 
 **Accuracy.** The initial code used finite differences, with an error of about
-$10^{-5}$ on $J(N)/N$ in dimension two. The new code uses Fourier basis, and a preconditionning method which allows for much faster convergence. 
+$10^{-5}$ on $J(N)/N$ in dimension two. The new code uses a Fourier basis, and a preconditioning method which allows for much faster convergence. 
 
 ## A large cluster
 
